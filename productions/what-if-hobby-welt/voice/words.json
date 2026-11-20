@@ -1,0 +1,71 @@
+{
+ "source": "voice/elevenlabs_take1.mp3",
+ "voice": "ElevenLabs – Christian Plasa – Dynamic and Vibrant (nsFsExJHz4xV1sOX6Kdn), eleven_multilingual_v2",
+ "words": [
+  {
+   "word": "v1",
+   "start": 0.4,
+   "end": 4.11
+  },
+  {
+   "word": "v2",
+   "start": 8.4,
+   "end": 11.17
+  },
+  {
+   "word": "v3",
+   "start": 12.2667,
+   "end": 14.6967
+  },
+  {
+   "word": "v4a",
+   "start": 15.7,
+   "end": 18.34
+  },
+  {
+   "word": "v4b",
+   "start": 19.9,
+   "end": 21.51
+  },
+  {
+   "word": "v5",
+   "start": 25.9,
+   "end": 29.53
+  },
+  {
+   "word": "v6",
+   "start": 33.1,
+   "end": 35.15
+  },
+  {
+   "word": "v7",
+   "start": 39.1,
+   "end": 41.33
+  },
+  {
+   "word": "v8a",
+   "start": 42.4,
+   "end": 44.44
+  },
+  {
+   "word": "v8b",
+   "start": 46.8,
+   "end": 49.19
+  },
+  {
+   "word": "v9",
+   "start": 50.9,
+   "end": 52.67
+  },
+  {
+   "word": "v10",
+   "start": 54.7,
+   "end": 56.17
+  },
+  {
+   "word": "v11",
+   "start": 58.3,
+   "end": 59.72
+  }
+ ]
+}

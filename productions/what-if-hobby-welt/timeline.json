@@ -1,0 +1,2631 @@
+{
+ "_comment": "ERZEUGT von tools/build_timeline.mjs aus beats.json – nicht von Hand ändern.",
+ "fps": 30,
+ "duration": 63.2,
+ "seed": 67,
+ "recipe": "B1",
+ "pointe": 59.6,
+ "title": {
+  "in": 0,
+  "out": 3.4
+ },
+ "shots": [
+  {
+   "id": "b_room",
+   "from": 0,
+   "to": 4.8,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 0,
+      "pos": [
+       -0.125,
+       1.6,
+       6.5
+      ],
+      "look": [
+       0,
+       1.35,
+       0.3
+      ],
+      "fov": 46
+     },
+     {
+      "t": 4.8,
+      "pos": [
+       0.125,
+       1.6,
+       3.9
+      ],
+      "look": [
+       0,
+       1.35,
+       0.3
+      ],
+      "fov": 46
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_split",
+   "from": 4.8,
+   "to": 7.4,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 4.8,
+      "pos": [
+       0.685,
+       1.55,
+       2.688
+      ],
+      "look": [
+       0,
+       1.45,
+       0.3
+      ],
+      "fov": 44
+     },
+     {
+      "t": 7.4,
+      "pos": [
+       1.026,
+       1.55,
+       2.229
+      ],
+      "look": [
+       0,
+       1.45,
+       0.3
+      ],
+      "fov": 44
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_doors",
+   "from": 7.4,
+   "to": 12,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 7.4,
+      "pos": [
+       -1.186,
+       8.95,
+       13.759
+      ],
+      "look": [
+       0,
+       1.6,
+       -3.2
+      ],
+      "fov": 58
+     },
+     {
+      "t": 12,
+      "pos": [
+       1.067,
+       8.25,
+       12.063
+      ],
+      "look": [
+       0,
+       1.6,
+       -3.2
+      ],
+      "fov": 58
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_enter_sport",
+   "from": 12,
+   "to": 15.2,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 12,
+      "pos": [
+       302.347,
+       0.4,
+       4.815
+      ],
+      "look": [
+       300,
+       1.6,
+       0.4
+      ],
+      "fov": 52
+     },
+     {
+      "t": 15.2,
+      "pos": [
+       302.571,
+       0.4,
+       3.464
+      ],
+      "look": [
+       300,
+       1.6,
+       0.4
+      ],
+      "fov": 52
+     }
+    ]
+   },
+   "transition_in": {
+    "type": "dip"
+   }
+  },
+  {
+   "id": "b_stadium",
+   "from": 15.2,
+   "to": 19.6,
+   "camera": {
+    "mode": "catmull",
+    "keys": [
+     {
+      "t": 15.2,
+      "pos": [
+       290.059,
+       12,
+       10.514
+      ],
+      "look": [
+       300,
+       3,
+       -22
+      ],
+      "fov": 50
+     },
+     {
+      "t": 16.3,
+      "pos": [
+       294.974,
+       12,
+       11.627
+      ],
+      "look": [
+       300,
+       3,
+       -22
+      ],
+      "fov": 50
+     },
+     {
+      "t": 17.4,
+      "pos": [
+       300,
+       12,
+       12
+      ],
+      "look": [
+       300,
+       3,
+       -22
+      ],
+      "fov": 50
+     },
+     {
+      "t": 18.5,
+      "pos": [
+       305.026,
+       12,
+       11.627
+      ],
+      "look": [
+       300,
+       3,
+       -22
+      ],
+      "fov": 50
+     },
+     {
+      "t": 19.6,
+      "pos": [
+       309.941,
+       12,
+       10.514
+      ],
+      "look": [
+       300,
+       3,
+       -22
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_training",
+   "from": 19.6,
+   "to": 22.6,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 19.6,
+      "pos": [
+       290.111,
+       1.4,
+       18.303
+      ],
+      "look": [
+       289,
+       1.15,
+       12
+      ],
+      "fov": 46
+     },
+     {
+      "t": 22.6,
+      "pos": [
+       302.111,
+       1.4,
+       18.303
+      ],
+      "look": [
+       301,
+       1.15,
+       12
+      ],
+      "fov": 46
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_goal",
+   "from": 22.6,
+   "to": 25.6,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 22.6,
+      "pos": [
+       307.005,
+       1.25,
+       -24.193
+      ],
+      "look": [
+       322,
+       1.1,
+       -23.8
+      ],
+      "fov": 48
+     },
+     {
+      "t": 25.6,
+      "pos": [
+       307.455,
+       1.25,
+       -23.419
+      ],
+      "look": [
+       322,
+       1.1,
+       -23.8
+      ],
+      "fov": 48
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_enter_game",
+   "from": 25.6,
+   "to": 28.8,
+   "camera": {
+    "mode": "catmull",
+    "keys": [
+     {
+      "t": 25.6,
+      "pos": [
+       600,
+       1.635,
+       6
+      ],
+      "look": [
+       600,
+       2.405,
+       -12
+      ],
+      "fov": 56
+     },
+     {
+      "t": 26.4,
+      "pos": [
+       600.029,
+       1.615,
+       5.8
+      ],
+      "look": [
+       600.009,
+       2.398,
+       -12
+      ],
+      "fov": 56
+     },
+     {
+      "t": 27.2,
+      "pos": [
+       599.986,
+       1.613,
+       5.6
+      ],
+      "look": [
+       599.996,
+       2.398,
+       -12
+      ],
+      "fov": 56
+     },
+     {
+      "t": 28,
+      "pos": [
+       599.977,
+       1.636,
+       5.4
+      ],
+      "look": [
+       599.993,
+       2.405,
+       -12
+      ],
+      "fov": 56
+     },
+     {
+      "t": 28.8,
+      "pos": [
+       600.024,
+       1.603,
+       5.2
+      ],
+      "look": [
+       600.007,
+       2.395,
+       -12
+      ],
+      "fov": 56
+     }
+    ]
+   },
+   "transition_in": {
+    "type": "dip"
+   }
+  },
+  {
+   "id": "b_arena",
+   "from": 28.8,
+   "to": 32.8,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 28.8,
+      "pos": [
+       597.816,
+       7.75,
+       8.778
+      ],
+      "look": [
+       595,
+       2.5,
+       -9
+      ],
+      "fov": 50
+     },
+     {
+      "t": 32.8,
+      "pos": [
+       603.344,
+       7.25,
+       4.886
+      ],
+      "look": [
+       595,
+       2.5,
+       -9
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_jump",
+   "from": 32.8,
+   "to": 36,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 32.8,
+      "pos": [
+       592.747,
+       3.7,
+       0.912
+      ],
+      "look": [
+       594,
+       3.4,
+       -8
+      ],
+      "fov": 46
+     },
+     {
+      "t": 36,
+      "pos": [
+       604.747,
+       4.1,
+       0.912
+      ],
+      "look": [
+       606,
+       3.8,
+       -8
+      ],
+      "fov": 46
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_boss",
+   "from": 36,
+   "to": 38.8,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 36,
+      "pos": [
+       607.216,
+       1.2,
+       -1.106
+      ],
+      "look": [
+       606,
+       3.4,
+       -8
+      ],
+      "fov": 54
+     },
+     {
+      "t": 38.8,
+      "pos": [
+       608.098,
+       1.2,
+       -2.808
+      ],
+      "look": [
+       606,
+       3.4,
+       -8
+      ],
+      "fov": 54
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_studio",
+   "from": 38.8,
+   "to": 42,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 38.8,
+      "pos": [
+       901.58,
+       1.55,
+       3.437
+      ],
+      "look": [
+       900,
+       1.35,
+       0.2
+      ],
+      "fov": 46
+     },
+     {
+      "t": 42,
+      "pos": [
+       901.237,
+       1.55,
+       2.26
+      ],
+      "look": [
+       900,
+       1.35,
+       0.2
+      ],
+      "fov": 46
+     }
+    ]
+   },
+   "transition_in": {
+    "type": "dip"
+   }
+  },
+  {
+   "id": "b_stage",
+   "from": 42,
+   "to": 46.4,
+   "camera": {
+    "mode": "catmull",
+    "keys": [
+     {
+      "t": 42,
+      "pos": [
+       1102.237,
+       3.5,
+       -7.525
+      ],
+      "look": [
+       1100,
+       2.6,
+       -2.5
+      ],
+      "fov": 52
+     },
+     {
+      "t": 43.1,
+      "pos": [
+       1101.144,
+       3.5,
+       -7.88
+      ],
+      "look": [
+       1100,
+       2.6,
+       -2.5
+      ],
+      "fov": 52
+     },
+     {
+      "t": 44.2,
+      "pos": [
+       1100,
+       3.5,
+       -8
+      ],
+      "look": [
+       1100,
+       2.6,
+       -2.5
+      ],
+      "fov": 52
+     },
+     {
+      "t": 45.3,
+      "pos": [
+       1098.856,
+       3.5,
+       -7.88
+      ],
+      "look": [
+       1100,
+       2.6,
+       -2.5
+      ],
+      "fov": 52
+     },
+     {
+      "t": 46.4,
+      "pos": [
+       1097.763,
+       3.5,
+       -7.525
+      ],
+      "look": [
+       1100,
+       2.6,
+       -2.5
+      ],
+      "fov": 52
+     }
+    ]
+   },
+   "transition_in": {
+    "type": "dip"
+   }
+  },
+  {
+   "id": "b_city",
+   "from": 46.4,
+   "to": 50.4,
+   "camera": {
+    "mode": "catmull",
+    "keys": [
+     {
+      "t": 46.4,
+      "pos": [
+       1400,
+       20.4,
+       6
+      ],
+      "look": [
+       1400,
+       19.6,
+       1.5
+      ],
+      "fov": 50
+     },
+     {
+      "t": 46.9,
+      "pos": [
+       1400,
+       19.596,
+       1.705
+      ],
+      "look": [
+       1400,
+       18.4,
+       -4.312
+      ],
+      "fov": 50
+     },
+     {
+      "t": 47.4,
+      "pos": [
+       1400,
+       18.989,
+       -2.079
+      ],
+      "look": [
+       1400,
+       17.2,
+       -10.125
+      ],
+      "fov": 50
+     },
+     {
+      "t": 47.9,
+      "pos": [
+       1400,
+       18.675,
+       -5.178
+      ],
+      "look": [
+       1400,
+       16,
+       -15.937
+      ],
+      "fov": 50
+     },
+     {
+      "t": 48.4,
+      "pos": [
+       1400,
+       18.8,
+       -7.363
+      ],
+      "look": [
+       1400,
+       14.8,
+       -21.75
+      ],
+      "fov": 50
+     },
+     {
+      "t": 48.9,
+      "pos": [
+       1400,
+       19.581,
+       -8.324
+      ],
+      "look": [
+       1400,
+       13.6,
+       -27.562
+      ],
+      "fov": 50
+     },
+     {
+      "t": 49.4,
+      "pos": [
+       1400,
+       21.344,
+       -7.649
+      ],
+      "look": [
+       1400,
+       12.4,
+       -33.375
+      ],
+      "fov": 50
+     },
+     {
+      "t": 49.9,
+      "pos": [
+       1400,
+       24.575,
+       -4.787
+      ],
+      "look": [
+       1400,
+       11.2,
+       -39.187
+      ],
+      "fov": 50
+     },
+     {
+      "t": 50.4,
+      "pos": [
+       1400,
+       30,
+       1
+      ],
+      "look": [
+       1400,
+       10,
+       -45
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_return",
+   "from": 50.4,
+   "to": 54.4,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 50.4,
+      "pos": [
+       -0.125,
+       2.2,
+       2
+      ],
+      "look": [
+       0,
+       1.6,
+       -4.5
+      ],
+      "fov": 48
+     },
+     {
+      "t": 54.4,
+      "pos": [
+       0.125,
+       2.2,
+       11.5
+      ],
+      "look": [
+       0,
+       1.6,
+       -4.5
+      ],
+      "fov": 48
+     }
+    ]
+   },
+   "transition_in": {
+    "type": "dip"
+   }
+  },
+  {
+   "id": "b_close",
+   "from": 54.4,
+   "to": 57.8,
+   "camera": {
+    "mode": "catmull",
+    "keys": [
+     {
+      "t": 54.4,
+      "pos": [
+       -1.5,
+       2,
+       3.516
+      ],
+      "look": [
+       0,
+       1.6,
+       -2.5
+      ],
+      "fov": 50
+     },
+     {
+      "t": 55.25,
+      "pos": [
+       -0.756,
+       2,
+       3.654
+      ],
+      "look": [
+       0,
+       1.6,
+       -2.5
+      ],
+      "fov": 50
+     },
+     {
+      "t": 56.1,
+      "pos": [
+       0,
+       2,
+       3.7
+      ],
+      "look": [
+       0,
+       1.6,
+       -2.5
+      ],
+      "fov": 50
+     },
+     {
+      "t": 56.95,
+      "pos": [
+       0.756,
+       2,
+       3.654
+      ],
+      "look": [
+       0,
+       1.6,
+       -2.5
+      ],
+      "fov": 50
+     },
+     {
+      "t": 57.8,
+      "pos": [
+       1.5,
+       2,
+       3.516
+      ],
+      "look": [
+       0,
+       1.6,
+       -2.5
+      ],
+      "fov": 50
+     }
+    ]
+   }
+  },
+  {
+   "id": "b_end",
+   "from": 57.8,
+   "to": 63.2,
+   "camera": {
+    "mode": "linear",
+    "keys": [
+     {
+      "t": 57.8,
+      "pos": [
+       -0.125,
+       2.45,
+       1.4
+      ],
+      "look": [
+       0,
+       1.55,
+       -1
+      ],
+      "fov": 48
+     },
+     {
+      "t": 63.2,
+      "pos": [
+       0.125,
+       2.45,
+       10
+      ],
+      "look": [
+       0,
+       1.55,
+       -1
+      ],
+      "fov": 48
+     }
+    ]
+   }
+  }
+ ],
+ "hud": [
+  {
+   "id": "room",
+   "from": 0,
+   "decimals": 0,
+   "value": {
+    "ease": "linear",
+    "keys": [
+     [
+      0,
+      0
+     ],
+     [
+      0.8,
+      4,
+      "hold"
+     ],
+     [
+      1.9,
+      8,
+      "hold"
+     ],
+     [
+      3,
+      12,
+      "hold"
+     ],
+     [
+      5.3,
+      24,
+      "hold"
+     ],
+     [
+      7.7,
+      27,
+      "hold"
+     ],
+     [
+      8.5,
+      30,
+      "hold"
+     ],
+     [
+      9.3,
+      33,
+      "hold"
+     ]
+    ]
+   },
+   "flashes": [
+    {
+     "t": 0.8,
+     "kind": "gain"
+    },
+    {
+     "t": 5.3,
+     "kind": "warn"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "from": 12,
+   "decimals": 0,
+   "value": {
+    "ease": "linear",
+    "keys": [
+     [
+      12,
+      33
+     ],
+     [
+      12.3,
+      10,
+      "hold"
+     ],
+     [
+      15,
+      30,
+      "linear"
+     ],
+     [
+      15.5,
+      30,
+      "linear"
+     ],
+     [
+      19.2,
+      55,
+      "linear"
+     ],
+     [
+      19.8,
+      55,
+      "linear"
+     ],
+     [
+      22.4,
+      78,
+      "linear"
+     ],
+     [
+      22.8,
+      78,
+      "linear"
+     ],
+     [
+      23.6,
+      90,
+      "linear"
+     ],
+     [
+      23.7,
+      100,
+      "hold"
+     ]
+    ]
+   },
+   "flashes": [
+    {
+     "t": 12.3,
+     "kind": "gain"
+    },
+    {
+     "t": 23.7,
+     "kind": "gain"
+    }
+   ]
+  },
+  {
+   "id": "game",
+   "from": 25.6,
+   "decimals": 0,
+   "value": {
+    "ease": "linear",
+    "keys": [
+     [
+      25.6,
+      100
+     ],
+     [
+      26,
+      10,
+      "hold"
+     ],
+     [
+      26,
+      20,
+      "hold"
+     ],
+     [
+      27.4,
+      30,
+      "hold"
+     ],
+     [
+      29.1,
+      30,
+      "linear"
+     ],
+     [
+      32.5,
+      55,
+      "linear"
+     ],
+     [
+      33.5,
+      64,
+      "hold"
+     ],
+     [
+      34.4,
+      73,
+      "hold"
+     ],
+     [
+      35.3,
+      82,
+      "hold"
+     ],
+     [
+      36.4,
+      82,
+      "linear"
+     ],
+     [
+      37.6,
+      100,
+      "linear"
+     ]
+    ]
+   },
+   "flashes": [
+    {
+     "t": 26,
+     "kind": "gain"
+    },
+    {
+     "t": 35.3,
+     "kind": "gain"
+    },
+    {
+     "t": 36.4,
+     "kind": "warn"
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "from": 38.8,
+   "decimals": 0,
+   "value": {
+    "ease": "linear",
+    "keys": [
+     [
+      38.8,
+      100
+     ],
+     [
+      39.4,
+      12,
+      "hold"
+     ],
+     [
+      39.4,
+      19,
+      "hold"
+     ],
+     [
+      41,
+      25,
+      "hold"
+     ],
+     [
+      42.3,
+      25,
+      "linear"
+     ],
+     [
+      46.1,
+      60,
+      "linear"
+     ],
+     [
+      46.7,
+      60,
+      "linear"
+     ],
+     [
+      50,
+      100,
+      "linear"
+     ]
+    ]
+   },
+   "flashes": [
+    {
+     "t": 39.4,
+     "kind": "gain"
+    },
+    {
+     "t": 42.5,
+     "kind": "gain"
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "from": 50.4,
+   "decimals": 0,
+   "value": {
+    "ease": "linear",
+    "keys": [
+     [
+      50.4,
+      100
+     ],
+     [
+      50.7,
+      3,
+      "hold"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "clock",
+   "from": 54.4,
+   "decimals": 0,
+   "value": {
+    "ease": "linear",
+    "keys": [
+     [
+      54.4,
+      3
+     ],
+     [
+      54.7,
+      10,
+      "hold"
+     ],
+     [
+      54.8,
+      10,
+      "linear"
+     ],
+     [
+      57.8,
+      6,
+      "linear"
+     ],
+     [
+      59.6,
+      3,
+      "linear"
+     ]
+    ]
+   },
+   "flashes": [
+    {
+     "t": 54.7,
+     "kind": "warn"
+    },
+    {
+     "t": 59.6,
+     "kind": "gain"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "l_free",
+   "in": 8.4,
+   "out": 11.8
+  },
+  {
+   "id": "l_sport",
+   "in": 12.2,
+   "out": 15.1
+  },
+  {
+   "id": "l_stadium",
+   "in": 15.6,
+   "out": 18
+  },
+  {
+   "id": "l_challenge",
+   "in": 19.9,
+   "out": 22.4
+  },
+  {
+   "id": "l_game",
+   "in": 25.8,
+   "out": 28.7
+  },
+  {
+   "id": "l_adventure",
+   "in": 33.1,
+   "out": 35.8
+  },
+  {
+   "id": "l_music",
+   "in": 39.1,
+   "out": 41.8
+  },
+  {
+   "id": "l_stage",
+   "in": 42.4,
+   "out": 44.6
+  },
+  {
+   "id": "l_city",
+   "in": 46.7,
+   "out": 50.2
+  },
+  {
+   "id": "l_three",
+   "in": 50.9,
+   "out": 53
+  },
+  {
+   "id": "l_one",
+   "in": 54.7,
+   "out": 57.5
+  },
+  {
+   "id": "l_where",
+   "in": 58.3,
+   "out": 60.8
+  }
+ ],
+ "events": [
+  {
+   "t": 0,
+   "id": "e_wall_glow",
+   "beat": "b_room",
+   "what": "Fugen der Rückwand glühen ab Frame 0 – die Wand arbeitet bereits",
+   "premise": "visible"
+  },
+  {
+   "t": 0.8,
+   "id": "e_ball",
+   "beat": "b_room",
+   "trigger": true,
+   "what": "Linkes Wandfeld wird zu Rasen, ein Fußball schießt aus der Wand und prallt neben dir auf",
+   "sfx": [
+    "thud"
+   ],
+   "flash": "gain",
+   "premise": "visible"
+  },
+  {
+   "t": 1.9,
+   "id": "e_pixels",
+   "beat": "b_room",
+   "what": "Mittleres Wandfeld wird zum Neon-Raster, Pixelwürfel quellen aus dem Bildschirm",
+   "sfx": [
+    "levelup"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 3,
+   "id": "e_notes",
+   "beat": "b_room",
+   "what": "Rechtes Wandfeld wird zur LED-Wand, Schallringe und Noten strömen aus dem Lautsprecher",
+   "sfx": [
+    "chord"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 5.3,
+   "id": "e_split",
+   "beat": "b_split",
+   "what": "Die Wände klappen in drei Richtungen nach außen, Licht flutet herein",
+   "sfx": [
+    "rumble"
+   ],
+   "flash": "warn",
+   "premise": "visible"
+  },
+  {
+   "t": 5.4,
+   "id": "e_react",
+   "beat": "b_split",
+   "what": "Du zuckst zurück, dann grinst du",
+   "premise": "visible"
+  },
+  {
+   "t": 7.7,
+   "id": "e_door_sport",
+   "beat": "b_doors",
+   "what": "Links steigt ein Tor mit Flutlicht-Grün aus dem Boden",
+   "sfx": [
+    "appear"
+   ],
+   "premise": "visible",
+   "setup_for": "e_choice"
+  },
+  {
+   "t": 8.5,
+   "id": "e_door_game",
+   "beat": "b_doors",
+   "what": "In der Mitte ein Tor mit Cyan-Neon",
+   "sfx": [
+    "zap"
+   ],
+   "premise": "visible",
+   "setup_for": "e_choice"
+  },
+  {
+   "t": 9.3,
+   "id": "e_door_music",
+   "beat": "b_doors",
+   "what": "Rechts ein Tor in Magenta und Gold",
+   "sfx": [
+    "shimmer"
+   ],
+   "premise": "visible",
+   "setup_for": "e_choice"
+  },
+  {
+   "t": 12.3,
+   "id": "e_step_sport",
+   "beat": "b_enter_sport",
+   "what": "Du trittst aus dem Tor – direkt in ein vollbesetztes Stadion",
+   "sfx": [
+    "cheer"
+   ],
+   "flash": "gain",
+   "premise": "visible"
+  },
+  {
+   "t": 15.8,
+   "id": "e_floodlights",
+   "beat": "b_stadium",
+   "what": "Die Flutlichter flammen auf, die Ränge stehen auf",
+   "sfx": [
+    "whistle"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 17.4,
+   "id": "e_wave",
+   "beat": "b_stadium",
+   "what": "Die Menge jubelt, Spieler laufen auf dem Rasen mit dir",
+   "sfx": [
+    "cheer"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 19.9,
+   "id": "e_sprint",
+   "beat": "b_training",
+   "what": "Startschuss: du sprintest mit drei Athleten über die Hürden",
+   "sfx": [
+    "hit"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 21.2,
+   "id": "e_hurdle",
+   "beat": "b_training",
+   "what": "Du nimmst die Hürde zuerst",
+   "sfx": [
+    "swoosh"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 23.2,
+   "id": "e_kick",
+   "beat": "b_goal",
+   "what": "Du schießt",
+   "sfx": [
+    "thud"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 23.7,
+   "id": "e_goal",
+   "beat": "b_goal",
+   "what": "Tor! Das Netz beult sich, das Stadion explodiert",
+   "sfx": [
+    "impact",
+    "cheer"
+   ],
+   "flash": "gain",
+   "premise": "visible"
+  },
+  {
+   "t": 24.3,
+   "id": "e_celebrate",
+   "beat": "b_goal",
+   "what": "Du drehst dich zur Kamera und jubelst",
+   "premise": "visible"
+  },
+  {
+   "t": 26,
+   "id": "e_grid",
+   "beat": "b_enter_game",
+   "what": "Der Boden leuchtet Reihe für Reihe bis zum Horizont auf",
+   "sfx": [
+    "levelup"
+   ],
+   "flash": "gain",
+   "premise": "visible"
+  },
+  {
+   "t": 27.4,
+   "id": "e_screens",
+   "beat": "b_enter_game",
+   "what": "Riesige Bildschirme und schwebende Plattformen schalten sich ein",
+   "sfx": [
+    "zap"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 29.3,
+   "id": "e_arena_crowd",
+   "beat": "b_arena",
+   "what": "Tausende Leuchtstäbe in den Rängen gehen gleichzeitig hoch",
+   "sfx": [
+    "cheer"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 30.8,
+   "id": "e_level",
+   "beat": "b_arena",
+   "what": "Plattformen fahren aus, ein Level baut sich auf",
+   "sfx": [
+    "charge"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 33.5,
+   "id": "e_coin1",
+   "beat": "b_jump",
+   "what": "Sprung auf die erste Plattform, Kristall eingesammelt",
+   "sfx": [
+    "coin"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 34.4,
+   "id": "e_coin2",
+   "beat": "b_jump",
+   "what": "Zweiter Sprung, zweiter Kristall",
+   "sfx": [
+    "coin"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 35.3,
+   "id": "e_coin3",
+   "beat": "b_jump",
+   "what": "Dritter Kristall – Level geschafft",
+   "sfx": [
+    "charge"
+   ],
+   "flash": "gain",
+   "premise": "visible"
+  },
+  {
+   "t": 36.4,
+   "id": "e_giant",
+   "beat": "b_boss",
+   "what": "Hinter dir baut sich ein haushoher Hologramm-Wächter auf",
+   "sfx": [
+    "boom"
+   ],
+   "flash": "warn",
+   "premise": "visible"
+  },
+  {
+   "t": 37.6,
+   "id": "e_ready",
+   "beat": "b_boss",
+   "what": "Du drehst dich um, grinst und nimmst Kampfhaltung ein",
+   "premise": "visible"
+  },
+  {
+   "t": 39.4,
+   "id": "e_pad",
+   "beat": "b_studio",
+   "what": "Du drückst ein Pad – Schallringe laufen sichtbar durch den Raum",
+   "sfx": [
+    "chord"
+   ],
+   "flash": "gain",
+   "premise": "visible"
+  },
+  {
+   "t": 40.6,
+   "id": "e_notes_fly",
+   "beat": "b_studio",
+   "what": "Leuchtende Noten steigen aus den Boxen",
+   "sfx": [
+    "shimmer"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 42.5,
+   "id": "e_lightshow",
+   "beat": "b_stage",
+   "what": "Die Lichtshow zündet, Scheinwerfer schwenken über Tausende",
+   "sfx": [
+    "chord"
+   ],
+   "flash": "gain",
+   "premise": "visible"
+  },
+  {
+   "t": 44.4,
+   "id": "e_crowd_jump",
+   "beat": "b_stage",
+   "what": "Die ganze Menge springt im Takt",
+   "sfx": [
+    "cheer"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 46.8,
+   "id": "e_city_pulse",
+   "beat": "b_city",
+   "what": "Die ganze Stadt pulsiert im Takt – Fenster, Leuchtschriften, Dächer",
+   "sfx": [
+    "boom"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 48.6,
+   "id": "e_beams",
+   "beat": "b_city",
+   "what": "Lichtsäulen schießen von den Dächern in den Himmel",
+   "sfx": [
+    "shimmer"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 51,
+   "id": "e_three",
+   "beat": "b_return",
+   "what": "Alle drei Tore leuchten, über jedem kreist sein Symbol",
+   "sfx": [
+    "shimmer"
+   ],
+   "premise": "visible"
+  },
+  {
+   "t": 54.7,
+   "id": "e_closing",
+   "beat": "b_close",
+   "what": "Die Tore beginnen sich zu schließen – nur eins bleibt",
+   "sfx": [
+    "power_down"
+   ],
+   "flash": "warn",
+   "premise": "visible"
+  },
+  {
+   "t": 56,
+   "id": "e_look",
+   "beat": "b_close",
+   "what": "Du schaust zwischen den Toren hin und her",
+   "premise": "visible"
+  },
+  {
+   "t": 58.1,
+   "id": "e_turn",
+   "beat": "b_end",
+   "what": "Du drehst dich zu dir – dem Zuschauer – um",
+   "premise": "visible"
+  },
+  {
+   "t": 59.6,
+   "id": "e_choice",
+   "beat": "b_end",
+   "what": "Pointe: Die Tore halten an, flammen ein letztes Mal auf – du zeigst auf den Zuschauer: Du entscheidest",
+   "sfx": [
+    "impact"
+   ],
+   "flash": "gain",
+   "premise": "visible"
+  }
+ ],
+ "beats": [
+  {
+   "id": "b_room",
+   "from": 0,
+   "to": 4.8,
+   "place": "zimmer",
+   "mood": "shock",
+   "framing": "medium",
+   "preset": "push",
+   "hud_change": true,
+   "data": {
+    "you": [
+     0,
+     0,
+     0.3,
+     0
+    ]
+   },
+   "act": 1,
+   "fact": {
+    "text": "Ein Fußballtor ist 7,32 m breit und 2,44 m hoch (Fußballregeln, Regel 1).",
+    "source": "IFAB, Laws of the Game, Law 1 – The Field of Play"
+   },
+   "showpiece": "glow"
+  },
+  {
+   "id": "b_split",
+   "from": 4.8,
+   "to": 7.4,
+   "place": "zimmer",
+   "mood": "happy",
+   "framing": "close",
+   "preset": "close",
+   "hud_change": true,
+   "act": 1
+  },
+  {
+   "id": "b_doors",
+   "from": 7.4,
+   "to": 12,
+   "place": "zwischenwelt",
+   "mood": "happy",
+   "framing": "high",
+   "preset": "high",
+   "hud_change": true,
+   "data": {
+    "doors": [
+     [
+      -3,
+      0,
+      -6.2
+     ],
+     [
+      0,
+      0,
+      -7.2
+     ],
+     [
+      3,
+      0,
+      -6.2
+     ]
+    ]
+   },
+   "act": 1
+  },
+  {
+   "id": "b_enter_sport",
+   "from": 12,
+   "to": 15.2,
+   "place": "stadion",
+   "mood": "laugh",
+   "framing": "low",
+   "preset": "low",
+   "hud_change": true,
+   "data": {
+    "from": [
+     300,
+     0,
+     -1.2
+    ],
+    "to": [
+     300,
+     0,
+     1.6
+    ]
+   },
+   "act": 2
+  },
+  {
+   "id": "b_stadium",
+   "from": 15.2,
+   "to": 19.6,
+   "place": "stadion",
+   "mood": "happy",
+   "framing": "wide",
+   "preset": "orbit",
+   "hud_change": true,
+   "act": 2,
+   "fact": {
+    "text": "Das größte Stadion der Welt, das Narendra-Modi-Stadion in Ahmedabad, fasst rund 132.000 Menschen.",
+    "source": "Gujarat Cricket Association / ICC, Kapazitätsangabe Narendra Modi Stadium"
+   },
+   "showpiece": "mass"
+  },
+  {
+   "id": "b_training",
+   "from": 19.6,
+   "to": 22.6,
+   "place": "trainingsplatz",
+   "mood": "happy",
+   "framing": "wide",
+   "preset": "track",
+   "hud_change": true,
+   "data": {
+    "run": [
+     289,
+     301,
+     12
+    ]
+   },
+   "act": 2
+  },
+  {
+   "id": "b_goal",
+   "from": 22.6,
+   "to": 25.6,
+   "place": "strafraum",
+   "mood": "laugh",
+   "framing": "wide",
+   "preset": "still",
+   "hud_change": true,
+   "data": {
+    "shooter": [
+     312,
+     0,
+     -24
+    ],
+    "goal": [
+     328,
+     0,
+     -24
+    ]
+   },
+   "act": 2
+  },
+  {
+   "id": "b_enter_game",
+   "from": 25.6,
+   "to": 28.8,
+   "place": "arena-eingang",
+   "mood": "shock",
+   "framing": "pov",
+   "preset": "pov",
+   "hud_change": true,
+   "act": 3,
+   "pov": true
+  },
+  {
+   "id": "b_arena",
+   "from": 28.8,
+   "to": 32.8,
+   "place": "arena",
+   "mood": "happy",
+   "framing": "high",
+   "preset": "high",
+   "hud_change": true,
+   "act": 3,
+   "fact": {
+    "text": "Weltweit spielen rund 3,4 Milliarden Menschen Videospiele.",
+    "source": "Newzoo, Global Games Market Report 2024 (3,42 Mrd. Spielerinnen und Spieler)"
+   },
+   "showpiece": "glow"
+  },
+  {
+   "id": "b_jump",
+   "from": 32.8,
+   "to": 36,
+   "place": "arena",
+   "mood": "laugh",
+   "framing": "wide",
+   "preset": "track",
+   "hud_change": true,
+   "data": {
+    "path": [
+     [
+      594,
+      1.2,
+      -8
+     ],
+     [
+      598,
+      1.8,
+      -8
+     ],
+     [
+      602,
+      2.4,
+      -8
+     ],
+     [
+      606,
+      2,
+      -8
+     ]
+    ]
+   },
+   "act": 3
+  },
+  {
+   "id": "b_boss",
+   "from": 36,
+   "to": 38.8,
+   "place": "arena",
+   "mood": "shock",
+   "framing": "low",
+   "preset": "low",
+   "hud_change": true,
+   "data": {
+    "you": [
+     606,
+     2,
+     -8
+    ]
+   },
+   "act": 3
+  },
+  {
+   "id": "b_studio",
+   "from": 38.8,
+   "to": 42,
+   "place": "studio",
+   "mood": "relief",
+   "framing": "medium",
+   "preset": "push",
+   "hud_change": true,
+   "data": {
+    "you": [
+     900,
+     0,
+     0.55,
+     3.14159
+    ]
+   },
+   "act": 4
+  },
+  {
+   "id": "b_stage",
+   "from": 42,
+   "to": 46.4,
+   "place": "bühne",
+   "mood": "laugh",
+   "framing": "wide",
+   "preset": "orbit",
+   "hud_change": true,
+   "data": {
+    "you": [
+     1100,
+     1.4,
+     -2.5
+    ]
+   },
+   "act": 4,
+   "fact": {
+    "text": "Das größte Gratis-Rockkonzert: Rod Stewart, Copacabana 1994, rund 3,5 Millionen Menschen.",
+    "source": "Guinness World Records, Largest free rock concert attendance (31.12.1994)"
+   },
+   "showpiece": "mass"
+  },
+  {
+   "id": "b_city",
+   "from": 46.4,
+   "to": 50.4,
+   "place": "musikstadt",
+   "mood": "happy",
+   "framing": "wide",
+   "preset": "crane",
+   "hud_change": true,
+   "data": {
+    "you": [
+     1400,
+     18,
+     1.5
+    ]
+   },
+   "act": 4,
+   "showpiece": "vista"
+  },
+  {
+   "id": "b_return",
+   "from": 50.4,
+   "to": 54.4,
+   "place": "zwischenwelt",
+   "mood": "neutral",
+   "framing": "wide",
+   "preset": "pull",
+   "hud_change": true,
+   "data": {
+    "you": [
+     0,
+     0,
+     0,
+     3.14159
+    ]
+   },
+   "act": 5
+  },
+  {
+   "id": "b_close",
+   "from": 54.4,
+   "to": 57.8,
+   "place": "zwischenwelt",
+   "mood": "worried",
+   "framing": "wide",
+   "preset": "orbit",
+   "hud_change": true,
+   "act": 5
+  },
+  {
+   "id": "b_end",
+   "from": 57.8,
+   "to": 63.2,
+   "place": "zwischenwelt",
+   "mood": "smug",
+   "framing": "wide",
+   "preset": "pull",
+   "hud_change": true,
+   "act": 5,
+   "showpiece": "glow"
+  }
+ ],
+ "audio": {
+  "fade_out": 1.2,
+  "beds": [
+   {
+    "src": "music:main",
+    "start": 0,
+    "end": 63.2,
+    "gain_db": -12,
+    "duck_db": -7
+   },
+   {
+    "src": "gen:room",
+    "start": 0,
+    "end": 12,
+    "gain_db": -17,
+    "automation": [
+     [
+      0,
+      -40
+     ],
+     [
+      0.25,
+      0
+     ],
+     [
+      11.75,
+      0
+     ],
+     [
+      12,
+      -40
+     ]
+    ],
+    "duck_db": -6
+   },
+   {
+    "src": "gen:stadium",
+    "start": 12,
+    "end": 25.6,
+    "gain_db": -17,
+    "automation": [
+     [
+      12,
+      -40
+     ],
+     [
+      12.25,
+      0
+     ],
+     [
+      25.35,
+      0
+     ],
+     [
+      25.6,
+      -40
+     ]
+    ],
+    "duck_db": -6
+   },
+   {
+    "src": "gen:arcade",
+    "start": 25.6,
+    "end": 38.8,
+    "gain_db": -17,
+    "automation": [
+     [
+      25.6,
+      -40
+     ],
+     [
+      25.85,
+      0
+     ],
+     [
+      38.55,
+      0
+     ],
+     [
+      38.8,
+      -40
+     ]
+    ],
+    "duck_db": -6
+   },
+   {
+    "src": "gen:room",
+    "start": 38.8,
+    "end": 42,
+    "gain_db": -17,
+    "automation": [
+     [
+      38.8,
+      -40
+     ],
+     [
+      39.05,
+      0
+     ],
+     [
+      41.75,
+      0
+     ],
+     [
+      42,
+      -40
+     ]
+    ],
+    "duck_db": -6
+   },
+   {
+    "src": "gen:concert",
+    "start": 42,
+    "end": 50.4,
+    "gain_db": -17,
+    "automation": [
+     [
+      42,
+      -40
+     ],
+     [
+      42.25,
+      0
+     ],
+     [
+      50.15,
+      0
+     ],
+     [
+      50.4,
+      -40
+     ]
+    ],
+    "duck_db": -6
+   },
+   {
+    "src": "gen:room",
+    "start": 50.4,
+    "end": 63.2,
+    "gain_db": -17,
+    "automation": [
+     [
+      50.4,
+      -40
+     ],
+     [
+      50.65,
+      0
+     ],
+     [
+      62.95,
+      0
+     ],
+     [
+      63.2,
+      -40
+     ]
+    ],
+    "duck_db": -6
+   }
+  ],
+  "sfx": [
+   {
+    "src": "gen:thud",
+    "t": 0.8,
+    "gain_db": -5,
+    "event": "e_ball"
+   },
+   {
+    "src": "gen:pop",
+    "t": 0.8,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:levelup",
+    "t": 1.9,
+    "gain_db": -12,
+    "event": "e_pixels"
+   },
+   {
+    "src": "gen:pop",
+    "t": 1.9,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:chord",
+    "t": 3,
+    "gain_db": -12,
+    "event": "e_notes"
+   },
+   {
+    "src": "gen:pop",
+    "t": 3,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:rumble",
+    "t": 5.3,
+    "gain_db": -8,
+    "event": "e_split"
+   },
+   {
+    "src": "gen:pop",
+    "t": 5.3,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:appear",
+    "t": 7.7,
+    "gain_db": -10,
+    "event": "e_door_sport"
+   },
+   {
+    "src": "gen:pop",
+    "t": 7.7,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:zap",
+    "t": 8.5,
+    "gain_db": -14,
+    "event": "e_door_game"
+   },
+   {
+    "src": "gen:pop",
+    "t": 8.5,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:shimmer",
+    "t": 9.3,
+    "gain_db": -13,
+    "event": "e_door_music"
+   },
+   {
+    "src": "gen:pop",
+    "t": 9.3,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:cheer",
+    "t": 12.3,
+    "gain_db": -9,
+    "event": "e_step_sport"
+   },
+   {
+    "src": "gen:whistle",
+    "t": 15.8,
+    "gain_db": -16,
+    "event": "e_floodlights"
+   },
+   {
+    "src": "gen:cheer",
+    "t": 17.4,
+    "gain_db": -12,
+    "event": "e_wave"
+   },
+   {
+    "src": "gen:hit",
+    "t": 19.9,
+    "gain_db": -10,
+    "event": "e_sprint"
+   },
+   {
+    "src": "gen:swoosh",
+    "t": 21.2,
+    "gain_db": -12,
+    "event": "e_hurdle"
+   },
+   {
+    "src": "gen:thud",
+    "t": 23.2,
+    "gain_db": -7,
+    "event": "e_kick"
+   },
+   {
+    "src": "gen:impact",
+    "t": 23.7,
+    "gain_db": -8,
+    "event": "e_goal"
+   },
+   {
+    "src": "gen:cheer",
+    "t": 23.7,
+    "gain_db": -8,
+    "event": "e_goal"
+   },
+   {
+    "src": "gen:levelup",
+    "t": 26,
+    "gain_db": -9,
+    "event": "e_grid"
+   },
+   {
+    "src": "gen:pop",
+    "t": 26,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:zap",
+    "t": 27.4,
+    "gain_db": -11,
+    "event": "e_screens"
+   },
+   {
+    "src": "gen:pop",
+    "t": 27.4,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:cheer",
+    "t": 29.3,
+    "gain_db": -14,
+    "event": "e_arena_crowd"
+   },
+   {
+    "src": "gen:charge",
+    "t": 30.8,
+    "gain_db": -12,
+    "event": "e_level"
+   },
+   {
+    "src": "gen:coin",
+    "t": 33.5,
+    "gain_db": -10,
+    "event": "e_coin1"
+   },
+   {
+    "src": "gen:coin",
+    "t": 34.4,
+    "gain_db": -10,
+    "event": "e_coin2"
+   },
+   {
+    "src": "gen:charge",
+    "t": 35.3,
+    "gain_db": -10,
+    "event": "e_coin3"
+   },
+   {
+    "src": "gen:boom",
+    "t": 36.4,
+    "gain_db": -8,
+    "event": "e_giant"
+   },
+   {
+    "src": "gen:chord",
+    "t": 39.4,
+    "gain_db": -9,
+    "event": "e_pad"
+   },
+   {
+    "src": "gen:pop",
+    "t": 39.4,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:shimmer",
+    "t": 40.6,
+    "gain_db": -15,
+    "event": "e_notes_fly"
+   },
+   {
+    "src": "gen:pop",
+    "t": 41,
+    "gain_db": -19,
+    "event": "hud_step"
+   },
+   {
+    "src": "gen:chord",
+    "t": 42.5,
+    "gain_db": -10,
+    "event": "e_lightshow"
+   },
+   {
+    "src": "gen:cheer",
+    "t": 44.4,
+    "gain_db": -12,
+    "event": "e_crowd_jump"
+   },
+   {
+    "src": "gen:boom",
+    "t": 46.8,
+    "gain_db": -12,
+    "event": "e_city_pulse"
+   },
+   {
+    "src": "gen:shimmer",
+    "t": 48.6,
+    "gain_db": -14,
+    "event": "e_beams"
+   },
+   {
+    "src": "gen:shimmer",
+    "t": 51,
+    "gain_db": -12,
+    "event": "e_three"
+   },
+   {
+    "src": "gen:power_down",
+    "t": 54.7,
+    "gain_db": -10,
+    "event": "e_closing"
+   },
+   {
+    "src": "gen:impact",
+    "t": 59.6,
+    "gain_db": -9,
+    "event": "e_choice"
+   }
+  ],
+  "voice": {
+   "src": "render/voice/voice.wav",
+   "words": "voice/words.json",
+   "gain_db": 0,
+   "source": "voice/elevenlabs_take1.mp3",
+   "segments": [
+    {
+     "id": "v1",
+     "from": 0,
+     "to": 3.71,
+     "beat": "b_room",
+     "at": 0.4
+    },
+    {
+     "id": "v2",
+     "from": 4.21,
+     "to": 6.98,
+     "beat": "b_doors",
+     "at": 1
+    },
+    {
+     "id": "v3",
+     "from": 7.53,
+     "to": 9.96,
+     "beat": "b_enter_sport",
+     "at": 0.25
+    },
+    {
+     "id": "v4a",
+     "from": 10.57,
+     "to": 13.21,
+     "beat": "b_stadium",
+     "at": 0.5
+    },
+    {
+     "id": "v4b",
+     "from": 13.63,
+     "to": 15.24,
+     "beat": "b_training",
+     "at": 0.3
+    },
+    {
+     "id": "v5",
+     "from": 16.07,
+     "to": 19.7,
+     "beat": "b_enter_game",
+     "at": 0.3
+    },
+    {
+     "id": "v6",
+     "from": 20.29,
+     "to": 22.34,
+     "beat": "b_jump",
+     "at": 0.3
+    },
+    {
+     "id": "v7",
+     "from": 23,
+     "to": 25.23,
+     "beat": "b_studio",
+     "at": 0.3
+    },
+    {
+     "id": "v8a",
+     "from": 25.78,
+     "to": 27.82,
+     "beat": "b_stage",
+     "at": 0.4
+    },
+    {
+     "id": "v8b",
+     "from": 28.26,
+     "to": 30.65,
+     "beat": "b_city",
+     "at": 0.4
+    },
+    {
+     "id": "v9",
+     "from": 31.3,
+     "to": 33.07,
+     "beat": "b_return",
+     "at": 0.5
+    },
+    {
+     "id": "v10",
+     "from": 33.7,
+     "to": 35.17,
+     "beat": "b_close",
+     "at": 0.3
+    },
+    {
+     "id": "v11",
+     "from": 35.51,
+     "to": 36.93,
+     "beat": "b_end",
+     "at": 0.5
+    }
+   ]
+  },
+  "music": {
+   "main": {
+    "bpm": 118,
+    "root": "E",
+    "seed": 23,
+    "sections": [
+     {
+      "from": 0,
+      "to": 4.8,
+      "style": "pulse"
+     },
+     {
+      "from": 4.8,
+      "to": 12,
+      "style": "calm"
+     },
+     {
+      "from": 12,
+      "to": 25.6,
+      "style": "drive"
+     },
+     {
+      "from": 25.6,
+      "to": 38.8,
+      "style": "pulse"
+     },
+     {
+      "from": 38.8,
+      "to": 42,
+      "style": "warm"
+     },
+     {
+      "from": 42,
+      "to": 50.4,
+      "style": "drive_hi"
+     },
+     {
+      "from": 50.4,
+      "to": 56.6,
+      "style": "calm"
+     },
+     {
+      "from": 56.6,
+      "to": 60.1,
+      "style": "silence"
+     },
+     {
+      "from": 60.1,
+      "to": 63.2,
+      "style": "warm"
+     }
+    ],
+    "duration": 63.2
+   }
+  }
+ },
+ "post": {
+  "vignette": 0.18
+ },
+ "hook": {
+  "type": "process",
+  "proof": "e_ball",
+  "question": "Was passiert mit meinem Zimmer – und welche Welt kommt da durch die Wand?",
+  "stakes": "Deine ganze Welt: Dein Zimmer verwandelt sich vor deinen Augen in dein Hobby.",
+  "withheld": "Die drei Tore, die drei Welten und dass du am Ende nur eine wählen darfst."
+ },
+ "story": {
+  "stake": "Deine ganze Welt – sie richtet sich nach EINEM Hobby, und du musst dich festlegen.",
+  "measure": "Hobby-Anteil deiner Welt in % (Phasen: Zimmer, Sportwelt, Gamingwelt, Musikwelt), am Ende Welten zur Wahl / Zeit bis die Tore schließen",
+  "question": "Was wäre, wenn dein Hobby deine Welt bestimmt?",
+  "turn": "e_closing"
+ },
+ "pointe_id": "e_choice",
+ "endcard": {
+  "in": 61,
+  "center": 0.3
+ }
+}

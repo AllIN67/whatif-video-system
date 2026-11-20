@@ -178,7 +178,7 @@ export function buildTimeline(B) {
   sfx.sort((a, c) => a.t - c.t);
   const beds = [];
   if (A.music) {
-    beds.push({ src: 'music:main', start: 0, end: duration, gain_db: A.music.gain_db ?? -9, ...(A.music.automation ? { automation: A.music.automation } : {}) });
+    beds.push({ src: 'music:main', start: 0, end: duration, gain_db: A.music.gain_db ?? -9, ...(A.music.automation ? { automation: A.music.automation } : {}), ...(A.music.duck_db ? { duck_db: A.music.duck_db } : {}) });
   }
   // Atmosphären: zusammenhängende Beats mit gleicher ambience = ein Bett mit 0,25-s-Rampen
   let run = null;
@@ -187,7 +187,7 @@ export function buildTimeline(B) {
     const g = A.ambience_gain_db ?? -16;
     const a = run.from;
     const z = run.to;
-    beds.push({ src: `gen:${run.name}`, start: a, end: z, gain_db: g, automation: [[a, -40], [r6(a + 0.25), 0], [r6(z - 0.25), 0], [z, -40]] });
+    beds.push({ src: `gen:${run.name}`, start: a, end: z, gain_db: g, automation: [[a, -40], [r6(a + 0.25), 0], [r6(z - 0.25), 0], [z, -40]], ...(A.ambience_duck_db ? { duck_db: A.ambience_duck_db } : {}) });
     run = null;
   };
   for (const b of beats) {
@@ -199,8 +199,12 @@ export function buildTimeline(B) {
   }
   flush();
   const audio = { fade_out: A.fade_out ?? 1.2, beds, sfx };
+  // Ergänzt 2026-11-20 (what-if-hobby-welt, Sprecher auf ausdrücklichen Auftrag): audio.voice unverändert durchreichen
+  // (audio_mix.py kennt es bereits); Musik/Atmosphären optional unter dem Sprecher absenken (duck_db). Ohne diese Felder
+  // entsteht dieselbe timeline.json wie bisher.
+  if (A.voice) audio.voice = A.voice;
   if (A.music) {
-    const { gain_db, automation, ...plan } = A.music;
+    const { gain_db, automation, duck_db, ...plan } = A.music;
     audio.music = { main: { ...plan, duration } };
   }
 

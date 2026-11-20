@@ -1,0 +1,28 @@
+{
+ "lang": "de",
+ "number_locale": "de-DE",
+ "title": { "text": "Was wäre, wenn dein Hobby deine Welt bestimmt?", "highlight": "Hobby" },
+ "hud": {
+  "room": { "label": "HOBBY-ANTEIL", "unit": " %", "sub": "DEINER WELT" },
+  "sport": { "label": "SPORTWELT", "unit": " %", "sub": "STADION: 132.000 PLÄTZE" },
+  "game": { "label": "GAMINGWELT", "unit": " %", "sub": "3,4 MRD. SPIELEN WELTWEIT" },
+  "music": { "label": "MUSIKWELT", "unit": " %", "sub": "REKORD: 3,5 MIO. FANS" },
+  "choice": { "label": "WELTEN ZUR WAHL", "unit": "", "sub": "NUR EINE BLEIBT" },
+  "clock": { "label": "TORE SCHLIESSEN IN", "unit": " s", "sub": "DU MUSST WÄHLEN" }
+ },
+ "lines": {
+  "l_free": "Nicht mehr nur in deiner Freizeit trainieren.",
+  "l_sport": "Du lebst in einer riesigen Sportwelt.",
+  "l_stadium": "Überall Stadien und Trainingsplätze.",
+  "l_challenge": "Und ständig neue Herausforderungen.",
+  "l_game": "Oder deine Welt wäre ein Gaming-Universum.",
+  "l_adventure": "Jede Ecke: ein neues Abenteuer.",
+  "l_music": "Vielleicht wäre Musik dein ganzes Leben.",
+  "l_stage": "Riesige Bühnen, eigene Studios.",
+  "l_city": "Eine Stadt, die nie aufhört zu spielen.",
+  "l_three": "Drei völlig unterschiedliche Welten.",
+  "l_one": "Aber du kannst nur eine wählen.",
+  "l_where": "In welcher würdest du leben?"
+ },
+ "endcard": { "title": "Sport, Gaming oder Musik – was wählst du?", "sub": "Schreib’s in die Kommentare" }
+}

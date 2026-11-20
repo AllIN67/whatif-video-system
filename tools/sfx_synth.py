@@ -229,6 +229,45 @@ SOUNDS = {
     "vibrate": (0.9, (
         f"aevalsrc='0.55*sin(2*PI*170*t)*(0.6+0.4*sin(2*PI*31*t))*(lt(t,0.28)+gte(t,0.45)*lt(t,0.73))*min(1,t/0.01)':d=0.9:s={SR},"
         "lowpass=f=900,pan=stereo|c0=c0|c1=c0[out]")),
+    # ---- Ergänzt 2026-11-20 (what-if-hobby-welt): Sport-, Gaming- und Musikwelt ----
+    # Stadion-Atmosphäre (90 s): breites Publikumsrauschen mit Wellen + ferne Rufe (Bandpass-Rauschstöße)
+    "stadium": (90.0, (
+        f"anoisesrc=d=90:c=pink:r={SR}:a=0.55:s=141,bandpass=f=700:width_type=o:w=2.4,{_env('0.7+0.3*sin(2*PI*0.09*t)*sin(2*PI*0.23*t+1)')}[a];"
+        f"anoisesrc=d=90:c=pink:r={SR}:a=0.55:s=142,bandpass=f=760:width_type=o:w=2.4,{_env('0.7+0.3*sin(2*PI*0.07*t+2)*sin(2*PI*0.19*t)')}[b];"
+        "[a][b]join=inputs=2:channel_layout=stereo[out]")),
+    # Jubel des Publikums (2,6 s): Rauschen im Stimmband, schnell an, langsam ab
+    "cheer": (2.6, (
+        f"anoisesrc=d=2.6:c=pink:r={SR}:a=0.9:s=143,bandpass=f=900:width_type=o:w=2.2,{_env('min(1,t/0.12)*exp(-0.9*t)*(0.85+0.15*sin(2*PI*5*t))')}[a];"
+        f"anoisesrc=d=2.6:c=pink:r={SR}:a=0.9:s=144,bandpass=f=1100:width_type=o:w=2.2,{_env('min(1,t/0.15)*exp(-0.85*t)*(0.85+0.15*sin(2*PI*6*t+1))')}[b];"
+        "[a][b]join=inputs=2:channel_layout=stereo[out]")),
+    # Pfiff (Trainer/Schiedsrichter): 2,9 kHz mit Triller
+    "whistle": (0.7, (
+        f"aevalsrc='0.4*sin(2*PI*(2900*t+40*sin(2*PI*28*t)))*min(1,t/0.01)*min(1,(0.7-t)/0.08)':d=0.7:s={SR},"
+        "pan=stereo|c0=c0|c1=c0[out]")),
+    # Gaming-Atmosphäre (90 s): tiefer Synth-Teppich + leises digitales Zirpen
+    "arcade": (90.0, (
+        f"aevalsrc='0.16*sin(2*PI*55*t)*(0.8+0.2*sin(2*PI*0.25*t))+0.08*sin(2*PI*110.5*t)+0.03*sin(2*PI*1760*t)*lt(mod(t,0.5),0.03)':d=90:s={SR}[a];"
+        f"anoisesrc=d=90:c=pink:r={SR}:a=0.05:s=145,highpass=f=2500,lowpass=f=8000,{_env('0.6+0.4*sin(2*PI*0.4*t)')}[b];"
+        "[a][b]amix=inputs=2:normalize=0,pan=stereo|c0=c0|c1=0.9*c0[out]")),
+    # Münze/Gegenstand eingesammelt: zwei schnelle Rechtecktöne (B5 → E6)
+    "coin": (0.45, (
+        f"aevalsrc='0.3*sgn(sin(2*PI*987.8*t))*lt(t,0.07)+0.3*sgn(sin(2*PI*1318.5*t))*gte(t,0.07)*exp(-9*(t-0.07))':d=0.45:s={SR},"
+        "lowpass=f=6000,afade=t=in:d=0.003,pan=stereo|c0=c0|c1=c0[out]")),
+    # Level-Start/Portal: aufsteigender Arpeggio-Sweep (digital)
+    "levelup": (1.2, (
+        f"aevalsrc='0.28*sgn(sin(2*PI*(440*pow(2,floor(t*12)/12*3))*t))*exp(-1.8*t)*min(1,t/0.004)':d=1.2:s={SR},"
+        "lowpass=f=5000,pan=stereo|c0=c0|c1=0.85*c0[out]")),
+    # Konzert-Atmosphäre (90 s): Publikum + Bühnenhall (gedämpfter Bass-Puls 120 BPM)
+    "concert": (90.0, (
+        f"anoisesrc=d=90:c=pink:r={SR}:a=0.4:s=146,bandpass=f=800:width_type=o:w=2.4,{_env('0.75+0.25*sin(2*PI*0.11*t)')}[a];"
+        f"aevalsrc='0.3*sin(2*PI*48*t)*exp(-10*mod(t,0.5))':d=90:s={SR},lowpass=f=160[b];"
+        f"anoisesrc=d=90:c=pink:r={SR}:a=0.4:s=147,bandpass=f=850:width_type=o:w=2.4,{_env('0.75+0.25*sin(2*PI*0.08*t+2)')}[c];"
+        "[a][c]join=inputs=2:channel_layout=stereo[ac];[b]pan=stereo|c0=c0|c1=c0[bb];[ac][bb]amix=inputs=2:normalize=0[out]")),
+    # Akkord-Schlag (Bühne/Lichtshow): Durakkord mit Obertönen, verklingend
+    "chord": (2.4, (
+        f"aevalsrc='(0.25*sin(2*PI*146.83*t)+0.22*sin(2*PI*220*t+0.4)+0.2*sin(2*PI*293.66*t+0.9)+0.16*sin(2*PI*369.99*t+1.3)+0.1*sin(2*PI*587.33*t+2))"
+        f"*min(1,t/0.006)*exp(-1.4*t)':d=2.4:s={SR},"
+        "pan=stereo|c0=c0|c1=0.94*c0[out]")),
 }
 
 

@@ -1,0 +1,217 @@
+{
+ "_comment": "Beat-Sheet (Quelle der Wahrheit), System V3, Rezept B1, Erzählform B5-Variante (Entdeckungsreise durch drei Welten, Begründung im LOG). Sprecher auf ausdrücklichen Auftrag (ElevenLabs, Christian Plasa – Dynamic and Vibrant): audio.voice.segments legt die Sätze beat-relativ an; voice/place_voice.py erzeugt daraus render/voice/voice.wav + voice/words.json. timeline.json: node tools/build_timeline.mjs productions/what-if-hobby-welt",
+ "recipe": "B1",
+ "fps": 30,
+ "seed": 67,
+ "title": { "in": 0, "out": 3.4 },
+ "hud": { "start": 0, "decimals": 0 },
+ "pointe": "e_choice",
+ "hook": {
+  "type": "process",
+  "proof": "e_ball",
+  "question": "Was passiert mit meinem Zimmer – und welche Welt kommt da durch die Wand?",
+  "stakes": "Deine ganze Welt: Dein Zimmer verwandelt sich vor deinen Augen in dein Hobby.",
+  "withheld": "Die drei Tore, die drei Welten und dass du am Ende nur eine wählen darfst."
+ },
+ "story": {
+  "stake": "Deine ganze Welt – sie richtet sich nach EINEM Hobby, und du musst dich festlegen.",
+  "measure": "Hobby-Anteil deiner Welt in % (Phasen: Zimmer, Sportwelt, Gamingwelt, Musikwelt), am Ende Welten zur Wahl / Zeit bis die Tore schließen",
+  "question": "Was wäre, wenn dein Hobby deine Welt bestimmt?",
+  "turn": "e_closing"
+ },
+ "endcard": { "beat": "b_end", "at": 3.2, "center": 0.3 },
+ "post": { "vignette": 0.18 },
+ "audio": {
+  "fade_out": 1.2,
+  "tick_gain_db": -19,
+  "whoosh_gain_db": -13,
+  "ambience_gain_db": -17,
+  "ambience_duck_db": -6,
+  "voice": {
+   "src": "render/voice/voice.wav",
+   "words": "voice/words.json",
+   "gain_db": 0,
+   "source": "voice/elevenlabs_take1.mp3",
+   "segments": [
+    { "id": "v1", "from": 0.0, "to": 3.71, "beat": "b_room", "at": 0.4 },
+    { "id": "v2", "from": 4.21, "to": 6.98, "beat": "b_doors", "at": 1.0 },
+    { "id": "v3", "from": 7.53, "to": 9.96, "beat": "b_enter_sport", "at": 0.25 },
+    { "id": "v4a", "from": 10.57, "to": 13.21, "beat": "b_stadium", "at": 0.5 },
+    { "id": "v4b", "from": 13.63, "to": 15.24, "beat": "b_training", "at": 0.3 },
+    { "id": "v5", "from": 16.07, "to": 19.70, "beat": "b_enter_game", "at": 0.3 },
+    { "id": "v6", "from": 20.29, "to": 22.34, "beat": "b_jump", "at": 0.3 },
+    { "id": "v7", "from": 23.00, "to": 25.23, "beat": "b_studio", "at": 0.3 },
+    { "id": "v8a", "from": 25.78, "to": 27.82, "beat": "b_stage", "at": 0.4 },
+    { "id": "v8b", "from": 28.26, "to": 30.65, "beat": "b_city", "at": 0.4 },
+    { "id": "v9", "from": 31.30, "to": 33.07, "beat": "b_return", "at": 0.5 },
+    { "id": "v10", "from": 33.70, "to": 35.17, "beat": "b_close", "at": 0.3 },
+    { "id": "v11", "from": 35.51, "to": 36.93, "beat": "b_end", "at": 0.5 }
+   ]
+  },
+  "music": {
+   "bpm": 118, "root": "E", "seed": 23, "gain_db": -12, "duck_db": -7,
+   "sections": [
+    { "from": 0, "to": 4.8, "style": "pulse" },
+    { "from": 4.8, "to": 12.0, "style": "calm" },
+    { "from": 12.0, "to": 25.6, "style": "drive" },
+    { "from": 25.6, "to": 38.8, "style": "pulse" },
+    { "from": 38.8, "to": 42.0, "style": "warm" },
+    { "from": 42.0, "to": 50.4, "style": "drive_hi" },
+    { "from": 50.4, "to": 56.6, "style": "calm" },
+    { "from": 56.6, "to": 60.1, "style": "silence" },
+    { "from": 60.1, "to": 63.2, "style": "warm" }
+   ]
+  }
+ },
+ "beats": [
+  { "id": "b_room", "dur": 4.8, "place": "zimmer", "mood": "shock", "ambience": "room", "act": 1, "showpiece": "glow",
+    "fact": { "text": "Ein Fußballtor ist 7,32 m breit und 2,44 m hoch (Fußballregeln, Regel 1).", "source": "IFAB, Laws of the Game, Law 1 – The Field of Play" },
+    "camera": { "preset": "push", "target": [0, 1.35, 0.3], "yaw": 0, "dist": 6.2, "distTo": 3.6, "height": 0.25, "fov": 46 },
+    "hud": { "label": "room", "to": 12, "mode": "steps", "steps": 3, "window": [0.8, 3.0], "tick": "pop" },
+    "events": [
+     { "id": "e_wall_glow", "at": 0.0, "what": "Fugen der Rückwand glühen ab Frame 0 – die Wand arbeitet bereits", "premise": "visible" },
+     { "id": "e_ball", "at": 0.8, "what": "Linkes Wandfeld wird zu Rasen, ein Fußball schießt aus der Wand und prallt neben dir auf", "sfx": "thud", "gain_db": -5, "trigger": true, "premise": "visible", "flash": "gain" },
+     { "id": "e_pixels", "at": 1.9, "what": "Mittleres Wandfeld wird zum Neon-Raster, Pixelwürfel quellen aus dem Bildschirm", "sfx": "levelup", "gain_db": -12, "premise": "visible" },
+     { "id": "e_notes", "at": 3.0, "what": "Rechtes Wandfeld wird zur LED-Wand, Schallringe und Noten strömen aus dem Lautsprecher", "sfx": "chord", "gain_db": -12, "premise": "visible" }
+    ],
+    "data": { "you": [0, 0, 0.3, 0] } },
+  { "id": "b_split", "dur": 2.6, "place": "zimmer", "mood": "happy", "ambience": "room", "act": 1,
+    "camera": { "preset": "close", "target": [0, 1.45, 0.3], "yaw": 22, "dist": 2.3, "height": 0.1, "swing": 12, "fov": 44 },
+    "hud": { "to": 24, "mode": "steps", "steps": 1, "window": [0.5, 0.9], "tick": "pop" },
+    "events": [
+     { "id": "e_split", "at": 0.5, "what": "Die Wände klappen in drei Richtungen nach außen, Licht flutet herein", "sfx": "rumble", "gain_db": -8, "premise": "visible", "flash": "warn" },
+     { "id": "e_react", "at": 0.6, "what": "Du zuckst zurück, dann grinst du", "premise": "visible" }
+    ] },
+  { "id": "b_doors", "dur": 4.6, "place": "zwischenwelt", "mood": "happy", "ambience": "room", "act": 1,
+    "camera": { "preset": "high", "target": [0, 1.6, -3.2], "yaw": 0, "dist": 17, "height": 7.0, "swing": 8, "fov": 58 },
+    "line": "l_free", "line_at": [1.0, -0.2],
+    "hud": { "to": 33, "mode": "steps", "steps": 3, "window": [0.3, 1.9], "tick": "pop" },
+    "events": [
+     { "id": "e_door_sport", "at": 0.3, "what": "Links steigt ein Tor mit Flutlicht-Grün aus dem Boden", "sfx": "appear", "gain_db": -10, "premise": "visible", "setup_for": "e_choice" },
+     { "id": "e_door_game", "at": 1.1, "what": "In der Mitte ein Tor mit Cyan-Neon", "sfx": "zap", "gain_db": -14, "premise": "visible", "setup_for": "e_choice" },
+     { "id": "e_door_music", "at": 1.9, "what": "Rechts ein Tor in Magenta und Gold", "sfx": "shimmer", "gain_db": -13, "premise": "visible", "setup_for": "e_choice" }
+    ],
+    "data": { "doors": [[-3.0, 0, -6.2], [0, 0, -7.2], [3.0, 0, -6.2]] } },
+  { "id": "b_enter_sport", "dur": 3.2, "place": "stadion", "mood": "laugh", "ambience": "stadium", "transition": "dip", "act": 2,
+    "camera": { "preset": "low", "target": [300, 1.6, 0.4], "yaw": 34, "dist": 5.0, "camHeight": 0.4, "fov": 52 },
+    "line": "l_sport", "line_at": [0.2, -0.1],
+    "hud": { "label": "sport", "to": 30, "mode": "linear", "window": [0.3, 3.0] },
+    "events": [
+     { "id": "e_step_sport", "at": 0.3, "what": "Du trittst aus dem Tor – direkt in ein vollbesetztes Stadion", "sfx": "cheer", "gain_db": -9, "premise": "visible", "flash": "gain", "hud_to": 10 }
+    ],
+    "data": { "from": [300, 0, -1.2], "to": [300, 0, 1.6] } },
+  { "id": "b_stadium", "dur": 4.4, "place": "stadion", "mood": "happy", "ambience": "stadium", "act": 2, "showpiece": "mass",
+    "fact": { "text": "Das größte Stadion der Welt, das Narendra-Modi-Stadion in Ahmedabad, fasst rund 132.000 Menschen.", "source": "Gujarat Cricket Association / ICC, Kapazitätsangabe Narendra Modi Stadium" },
+    "camera": { "preset": "orbit", "target": [300, 3.0, -22], "yaw": 0, "dist": 34, "height": 9, "swing": 34, "fov": 50 },
+    "line": "l_stadium", "line_at": [0.4, 2.8],
+    "hud": { "to": 55, "mode": "linear", "window": [0.3, 4.0] },
+    "events": [
+     { "id": "e_floodlights", "at": 0.6, "what": "Die Flutlichter flammen auf, die Ränge stehen auf", "sfx": "whistle", "gain_db": -16, "premise": "visible" },
+     { "id": "e_wave", "at": 2.2, "what": "Die Menge jubelt, Spieler laufen auf dem Rasen mit dir", "sfx": "cheer", "gain_db": -12, "premise": "visible" }
+    ] },
+  { "id": "b_training", "dur": 3.0, "place": "trainingsplatz", "mood": "happy", "ambience": "stadium", "act": 2,
+    "camera": { "preset": "track", "a": [289, 1.15, 12], "b": [301, 1.15, 12], "yaw": 10, "dist": 6.4, "height": 0.25, "fov": 46 },
+    "line": "l_challenge", "line_at": [0.3, -0.2],
+    "hud": { "to": 78, "mode": "linear", "window": [0.2, 2.8] },
+    "events": [
+     { "id": "e_sprint", "at": 0.3, "what": "Startschuss: du sprintest mit drei Athleten über die Hürden", "sfx": "hit", "gain_db": -10, "premise": "visible" },
+     { "id": "e_hurdle", "at": 1.6, "what": "Du nimmst die Hürde zuerst", "sfx": "swoosh", "gain_db": -12, "premise": "visible" }
+    ],
+    "data": { "run": [289, 301, 12] } },
+  { "id": "b_goal", "dur": 3.0, "place": "strafraum", "mood": "laugh", "ambience": "stadium", "act": 2,
+    "camera": { "preset": "still", "target": [322, 1.1, -23.8], "yaw": -90, "dist": 15, "height": 0.15, "fov": 48 },
+    "hud": { "to": 90, "mode": "linear", "window": [0.2, 1.0] },
+    "events": [
+     { "id": "e_kick", "at": 0.6, "what": "Du schießt", "sfx": "thud", "gain_db": -7, "premise": "visible" },
+     { "id": "e_goal", "at": 1.1, "what": "Tor! Das Netz beult sich, das Stadion explodiert", "sfx": ["impact", "cheer"], "gain_db": -8, "premise": "visible", "flash": "gain", "hud_to": 100 },
+     { "id": "e_celebrate", "at": 1.7, "what": "Du drehst dich zur Kamera und jubelst", "premise": "visible" }
+    ],
+    "data": { "shooter": [312, 0, -24], "goal": [328, 0, -24] } },
+  { "id": "b_enter_game", "dur": 3.2, "place": "arena-eingang", "mood": "shock", "ambience": "arcade", "transition": "dip", "act": 3, "pov": true,
+    "camera": { "preset": "pov", "eye": [600, 1.62, 6.0], "eyeTo": [600, 1.62, 5.2], "target": [600, 2.4, -12], "fov": 56 },
+    "line": "l_game", "line_at": [0.2, -0.1],
+    "hud": { "label": "game", "to": 30, "mode": "steps", "steps": 2, "window": [0.4, 1.8], "tick": "pop" },
+    "events": [
+     { "id": "e_grid", "at": 0.4, "what": "Der Boden leuchtet Reihe für Reihe bis zum Horizont auf", "sfx": "levelup", "gain_db": -9, "premise": "visible", "flash": "gain", "hud_to": 10 },
+     { "id": "e_screens", "at": 1.8, "what": "Riesige Bildschirme und schwebende Plattformen schalten sich ein", "sfx": "zap", "gain_db": -11, "premise": "visible" }
+    ] },
+  { "id": "b_arena", "dur": 4.0, "place": "arena", "mood": "happy", "ambience": "arcade", "act": 3, "showpiece": "glow",
+    "fact": { "text": "Weltweit spielen rund 3,4 Milliarden Menschen Videospiele.", "source": "Newzoo, Global Games Market Report 2024 (3,42 Mrd. Spielerinnen und Spieler)" },
+    "camera": { "preset": "high", "target": [595, 2.5, -9], "yaw": 20, "dist": 18, "height": 5, "swing": 22, "fov": 50 },
+    "hud": { "to": 55, "mode": "linear", "window": [0.3, 3.7] },
+    "events": [
+     { "id": "e_arena_crowd", "at": 0.5, "what": "Tausende Leuchtstäbe in den Rängen gehen gleichzeitig hoch", "sfx": "cheer", "gain_db": -14, "premise": "visible" },
+     { "id": "e_level", "at": 2.0, "what": "Plattformen fahren aus, ein Level baut sich auf", "sfx": "charge", "gain_db": -12, "premise": "visible" }
+    ] },
+  { "id": "b_jump", "dur": 3.2, "place": "arena", "mood": "laugh", "ambience": "arcade", "act": 3,
+    "camera": { "preset": "track", "a": [594, 3.4, -8], "b": [606, 3.8, -8], "yaw": -8, "dist": 9.0, "height": 0.3, "fov": 46 },
+    "line": "l_adventure", "line_at": [0.3, -0.2],
+    "hud": { "to": 82, "mode": "steps", "steps": 3, "window": [0.7, 2.5] },
+    "events": [
+     { "id": "e_coin1", "at": 0.7, "what": "Sprung auf die erste Plattform, Kristall eingesammelt", "sfx": "coin", "gain_db": -10, "premise": "visible" },
+     { "id": "e_coin2", "at": 1.6, "what": "Zweiter Sprung, zweiter Kristall", "sfx": "coin", "gain_db": -10, "premise": "visible" },
+     { "id": "e_coin3", "at": 2.5, "what": "Dritter Kristall – Level geschafft", "sfx": "charge", "gain_db": -10, "premise": "visible", "flash": "gain" }
+    ],
+    "data": { "path": [[594, 1.2, -8], [598, 1.8, -8], [602, 2.4, -8], [606, 2.0, -8]] } },
+  { "id": "b_boss", "dur": 2.8, "place": "arena", "mood": "shock", "ambience": "arcade", "act": 3,
+    "camera": { "preset": "low", "target": [606, 3.4, -8], "yaw": 16, "dist": 7.0, "camHeight": 1.2, "fov": 54 },
+    "hud": { "to": 100, "mode": "linear", "window": [0.4, 1.6] },
+    "events": [
+     { "id": "e_giant", "at": 0.4, "what": "Hinter dir baut sich ein haushoher Hologramm-Wächter auf", "sfx": "boom", "gain_db": -8, "premise": "visible", "flash": "warn" },
+     { "id": "e_ready", "at": 1.6, "what": "Du drehst dich um, grinst und nimmst Kampfhaltung ein", "premise": "visible" }
+    ],
+    "data": { "you": [606, 2.0, -8] } },
+  { "id": "b_studio", "dur": 3.2, "place": "studio", "mood": "relief", "ambience": "room", "transition": "dip", "act": 4,
+    "camera": { "preset": "push", "target": [900, 1.35, 0.2], "yaw": 28, "dist": 3.6, "distTo": 2.4, "height": 0.2, "fov": 46 },
+    "line": "l_music", "line_at": [0.3, -0.2],
+    "hud": { "label": "music", "to": 25, "mode": "steps", "steps": 2, "window": [0.6, 2.2], "tick": "pop" },
+    "events": [
+     { "id": "e_pad", "at": 0.6, "what": "Du drückst ein Pad – Schallringe laufen sichtbar durch den Raum", "sfx": "chord", "gain_db": -9, "premise": "visible", "flash": "gain", "hud_to": 12 },
+     { "id": "e_notes_fly", "at": 1.8, "what": "Leuchtende Noten steigen aus den Boxen", "sfx": "shimmer", "gain_db": -15, "premise": "visible" }
+    ],
+    "data": { "you": [900, 0, 0.55, 3.14159] } },
+  { "id": "b_stage", "dur": 4.4, "place": "bühne", "mood": "laugh", "ambience": "concert", "transition": "dip", "act": 4, "showpiece": "mass",
+    "fact": { "text": "Das größte Gratis-Rockkonzert: Rod Stewart, Copacabana 1994, rund 3,5 Millionen Menschen.", "source": "Guinness World Records, Largest free rock concert attendance (31.12.1994)" },
+    "camera": { "preset": "orbit", "target": [1100, 2.6, -2.5], "yaw": 180, "dist": 5.5, "height": 0.9, "swing": 48, "fov": 52 },
+    "line": "l_stage", "line_at": [0.4, 2.6],
+    "hud": { "to": 60, "mode": "linear", "window": [0.3, 4.1] },
+    "events": [
+     { "id": "e_lightshow", "at": 0.5, "what": "Die Lichtshow zündet, Scheinwerfer schwenken über Tausende", "sfx": "chord", "gain_db": -10, "premise": "visible", "flash": "gain" },
+     { "id": "e_crowd_jump", "at": 2.4, "what": "Die ganze Menge springt im Takt", "sfx": "cheer", "gain_db": -12, "premise": "visible" }
+    ],
+    "data": { "you": [1100, 1.4, -2.5] } },
+  { "id": "b_city", "dur": 4.0, "place": "musikstadt", "mood": "happy", "ambience": "concert", "act": 4, "showpiece": "vista",
+    "camera": { "preset": "crane", "target": [1400, 19.6, 1.5], "targetTo": [1400, 10, -45], "yaw": 0, "dist": 4.5, "distTo": 46, "height": 0.8, "heightTo": 20, "fov": 50 },
+    "line": "l_city", "line_at": [0.3, -0.2],
+    "hud": { "to": 100, "mode": "linear", "window": [0.3, 3.6] },
+    "events": [
+     { "id": "e_city_pulse", "at": 0.4, "what": "Die ganze Stadt pulsiert im Takt – Fenster, Leuchtschriften, Dächer", "sfx": "boom", "gain_db": -12, "premise": "visible" },
+     { "id": "e_beams", "at": 2.2, "what": "Lichtsäulen schießen von den Dächern in den Himmel", "sfx": "shimmer", "gain_db": -14, "premise": "visible" }
+    ],
+    "data": { "you": [1400, 18, 1.5] } },
+  { "id": "b_return", "dur": 4.0, "place": "zwischenwelt", "mood": "neutral", "ambience": "room", "transition": "dip", "act": 5,
+    "camera": { "preset": "pull", "target": [0, 1.6, -4.5], "yaw": 0, "dist": 6.5, "distTo": 16.0, "height": 0.6, "fov": 48 },
+    "line": "l_three", "line_at": [0.5, 2.6],
+    "hud": { "label": "choice", "to": 3, "mode": "steps", "steps": 1, "window": [0.3, 0.6] },
+    "events": [
+     { "id": "e_three", "at": 0.6, "what": "Alle drei Tore leuchten, über jedem kreist sein Symbol", "sfx": "shimmer", "gain_db": -12, "premise": "visible" }
+    ],
+    "data": { "you": [0, 0, 0, 3.14159] } },
+  { "id": "b_close", "dur": 3.4, "place": "zwischenwelt", "mood": "worried", "ambience": "room", "act": 5,
+    "camera": { "preset": "orbit", "target": [0, 1.6, -2.5], "yaw": 0, "dist": 6.2, "height": 0.4, "swing": 28, "fov": 50 },
+    "line": "l_one", "line_at": [0.3, -0.3],
+    "hud": { "label": "clock", "to": 6, "mode": "linear", "window": [0.4, 3.4] },
+    "events": [
+     { "id": "e_closing", "at": 0.3, "what": "Die Tore beginnen sich zu schließen – nur eins bleibt", "sfx": "power_down", "gain_db": -10, "premise": "visible", "flash": "warn", "hud_to": 10 },
+     { "id": "e_look", "at": 1.6, "what": "Du schaust zwischen den Toren hin und her", "premise": "visible" }
+    ] },
+  { "id": "b_end", "dur": 5.4, "place": "zwischenwelt", "mood": "smug", "ambience": "room", "act": 5, "showpiece": "glow",
+    "camera": { "preset": "pull", "target": [0, 1.55, -1.0], "yaw": 0, "dist": 2.4, "distTo": 11.0, "height": 0.9, "fov": 48 },
+    "line": "l_where", "line_at": [0.5, 3.0],
+    "hud": { "to": 3, "mode": "linear", "window": [0.0, 1.8] },
+    "events": [
+     { "id": "e_turn", "at": 0.3, "what": "Du drehst dich zu dir – dem Zuschauer – um", "premise": "visible" },
+     { "id": "e_choice", "at": 1.8, "what": "Pointe: Die Tore halten an, flammen ein letztes Mal auf – du zeigst auf den Zuschauer: Du entscheidest", "sfx": "impact", "gain_db": -9, "premise": "visible", "flash": "gain" }
+    ] }
+ ]
+}

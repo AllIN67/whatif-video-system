@@ -504,6 +504,55 @@ export function createHumanFactory(THREE, core) {
         armL.elbow.rotation.x = armR.elbow.rotation.x = -0.25;
       },
     });
+    // Ergänzt 2026-11-20 (what-if-hobby-welt, additiv): Sport, Gaming, Musik. kick ist Einmal-Pose (act(): local: true).
+    Object.assign(POSES, {
+      // Schuss: Ausholen (0–0,25 s) → Durchschwingen des rechten Beins (0,25–0,45 s) → Nachschwingen
+      kick(p) {
+        relax();
+        const back = clamp01(p / 0.25);
+        const fwd = clamp01((p - 0.25) / 0.2);
+        const k = back * (1 - fwd);
+        legR.hip.rotation.x = 0.7 * k - 1.25 * fwd * (1 - 0.35 * clamp01((p - 0.6) / 0.5));
+        legR.knee.rotation.x = 1.1 * k + 0.15 * fwd;
+        legL.knee.rotation.x = 0.25;
+        spine.rotation.x = -0.12 * fwd;
+        armL.shoulder.rotation.z = 0.5 + 0.5 * fwd;
+        armR.shoulder.rotation.x = -0.6 * fwd;
+        armR.shoulder.rotation.z = -0.3;
+      },
+      // Controller vor dem Bauch halten, Daumen tippen (zyklisch)
+      gamepad(p) {
+        relax();
+        armL.shoulder.rotation.x = armR.shoulder.rotation.x = -0.55;
+        armL.elbow.rotation.x = armR.elbow.rotation.x = -1.05 - 0.05 * Math.sin(p * TAU * 2);
+        armL.shoulder.rotation.z = -0.18;
+        armR.shoulder.rotation.z = 0.18;
+        head.rotation.x = 0.12;
+      },
+      // Am Mischpult/Pads spielen: beide Hände vorn, abwechselnd tippen (zyklisch)
+      play(p) {
+        relax();
+        const a = Math.max(0, Math.sin(p * TAU));
+        const b = Math.max(0, Math.sin(p * TAU + Math.PI));
+        armL.shoulder.rotation.x = -0.75 + 0.18 * a;
+        armR.shoulder.rotation.x = -0.75 + 0.18 * b;
+        armL.elbow.rotation.x = armR.elbow.rotation.x = -0.7;
+        spine.rotation.x = 0.12 + 0.03 * Math.sin(p * TAU * 2);
+        head.rotation.x = 0.18 + 0.05 * Math.sin(p * TAU * 2);
+      },
+      // Bühne: eine Hand am Mikro, andere Faust in die Luft, Kopfnicken im Takt (zyklisch)
+      sing(p) {
+        relax();
+        armR.shoulder.rotation.x = -1.3;
+        armR.shoulder.rotation.z = 0.25;
+        armR.elbow.rotation.x = -1.6;
+        armL.shoulder.rotation.z = 2.4 + 0.25 * Math.sin(p * TAU);
+        armL.elbow.rotation.z = 0.2;
+        spine.rotation.x = -0.08;
+        head.rotation.x = -0.15 + 0.08 * Math.sin(p * TAU);
+        body.position.y = 0.03 * Math.abs(Math.sin(p * TAU));
+      },
+    });
     const seatLegs = (k = 1) => {
       body.position.y = -0.47 * k;
       legL.hip.rotation.x = legR.hip.rotation.x = (-Math.PI / 2) * k;
